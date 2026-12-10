@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xhn159xhn.github.io/proposal-guard-site/sitemap.xml
