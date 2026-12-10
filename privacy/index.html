@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy — Proposal Guard for Upwork</title>
-  <meta name="description" content="Privacy Policy for Proposal Guard for Upwork: 100% local job scoring, chrome.storage.local data storage, Lemon Squeezy license checks, and optional BYOK disclosure." />
+  <meta name="description" content="Privacy Policy for Proposal Guard for Upwork: 100% local job scoring, chrome.storage.local data storage, Polar (api.polar.sh) / Creem license checks, and optional BYOK disclosure." />
   <link rel="canonical" href="https://xhn159xhn.github.io/proposal-guard-site/privacy/" />
   <meta property="og:title" content="Privacy Policy — Proposal Guard for Upwork" />
-  <meta property="og:description" content="Privacy Policy for Proposal Guard for Upwork: 100% local job scoring, chrome.storage.local data storage, Lemon Squeezy license checks, and optional BYOK disclosure." />
+  <meta property="og:description" content="Privacy Policy for Proposal Guard for Upwork: 100% local job scoring, chrome.storage.local data storage, Polar (api.polar.sh) / Creem license checks, and optional BYOK disclosure." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xhn159xhn.github.io/proposal-guard-site/privacy/" />
   <style>
@@ -973,14 +973,14 @@ a:hover {
           </ul>
           <p>You can delete all locally stored data at any time by clearing extension storage or uninstalling the extension.</p>
 
-          <h2>3. Pro License Verification via Lemon Squeezy</h2>
+          <h2>3. Pro License Verification via Polar / Creem</h2>
           <p>
-            If—and only if—you voluntarily enter a Pro license key in the extension Options or Sidebar, the extension sends license activation, validation, or deactivation requests directly to Lemon Squeezy's official License API (<span class="code-inline">https://api.lemonsqueezy.com</span>).
+            If—and only if—you voluntarily enter a Pro license key in the extension Options or Sidebar, the extension sends license activation, validation, or deactivation requests directly to Polar's public Customer Portal License API (<span class="code-inline">https://api.polar.sh</span>), or—when the optional Creem channel is enabled—to our dedicated Creem HTTPS license verification proxy.
           </p>
           <ul>
-            <li>Data transmitted is strictly limited to your license key and a non-identifying device instance label needed to activate, validate, or release your seat.</li>
-            <li>If you use the Free tier without activating a Pro license, zero requests are made to <span class="code-inline">api.lemonsqueezy.com</span>.</li>
-            <li>Billing and payment processing are handled by Lemon Squeezy as Merchant of Record under Lemon Squeezy's own privacy policy.</li>
+            <li>Data transmitted is strictly limited to your license key and a non-identifying device instance label needed to activate, validate, or release your seat. No merchant API keys are ever shipped in the extension.</li>
+            <li>If you use the Free tier without activating a Pro license, zero requests are made to <span class="code-inline">api.polar.sh</span> or any billing proxy.</li>
+            <li>Billing and payment processing are handled by Polar (api.polar.sh) or Creem as Merchant of Record under their respective privacy policies.</li>
           </ul>
 
           <h2>4. Optional BYOK (Bring Your Own Key) AI Requests</h2>
@@ -993,7 +993,7 @@ a:hover {
 
           <h2>5. Permissions &amp; Limited Use Compliance</h2>
           <p>
-            Proposal Guard requests only the minimal Chrome Manifest V3 permissions required to operate (<span class="code-inline">storage</span>, Upwork job pages, <span class="code-inline">api.lemonsqueezy.com</span> for license verification, and user-approved optional HTTPS domains for BYOK). Information received from Chrome APIs adheres strictly to the Chrome Web Store User Data Policy, including the Limited Use requirements.
+            Proposal Guard requests only the minimal Chrome Manifest V3 permissions required to operate (<span class="code-inline">storage</span>, Upwork job pages, <span class="code-inline">api.polar.sh</span> for license verification, and user-approved optional HTTPS domains for BYOK or optional Creem proxy). Information received from Chrome APIs adheres strictly to the Chrome Web Store User Data Policy, including the Limited Use requirements.
           </p>
 
           <h2>6. Policy Updates &amp; Contact</h2>
